@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "8296d391086955122296cc70",
+  "owner": "kbxmsy",
+  "repo": "page-0fbf899dcf29ecbc2f822167",
+  "title": "创客云(Maker)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "0fbf899dcf29ecbc2f822167",
+      "a": "创客云(Maker)",
+      "b": "2027最新官网",
+      "entity": "创客云(Maker)",
+      "brand": "创客云(Maker)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "1656103784f3dbd3d23a79942f2b4b678875bcaa00e7209d3b836b61bac1b2e0",
+      "content": {
+        "primary_entity": "创客云(Maker)",
+        "keyword1": "创客云(Maker)",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统挑选对应订阅客户端，完成导入后即可同步节点策略。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐后在客户端导入订阅，即可按周期使用加速线路。",
+          "AI_CLOSING_TITLE": "选好套餐，导入即用",
+          "AI_DESCRIPTION": "，创客云（Maker）提供基础版、旗舰版与团队版三档方案，分别对应每月 100GB、300GB 与 1000GB 流量，支持 3 台、5 台与 20 台设备同时在线。旗舰版额外包含全节点原生流媒体解锁与 IPLC 专线游戏加速优化，团队版则提供 VIP 专属高带宽节点与企业定制路由。用户可按设备数量、月流量需求和订阅周期选择方案，在客户端导入订阅后使用。",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量与订阅周期三个角度梳理创客云（Maker）的使用方式。",
+          "AI_FEATURES_TITLE": "套餐、设备与订阅周期",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量配 3 台设备，旗舰版 300GB 配 5 台，团队版 1000GB 配 20 台，按需选择档位。",
+          "AI_FEATURE_TEXT_2": "手机、平板与电脑可通过对应客户端导入订阅，单账号设备额度按所选套餐档位执行。",
+          "AI_FEATURE_TEXT_3": "月付灵活，按年付基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长期使用更合适。",
+          "AI_FEATURE_TITLE_1": "三档流量与设备额度",
+          "AI_FEATURE_TITLE_2": "多设备同步订阅",
+          "AI_FEATURE_TITLE_3": "月付年付灵活切换",
+          "AI_GUIDE_INTRO": "根据自己的设备数量、流量需求与预算选定套餐档位。",
+          "AI_GUIDE_TITLE": "三步选对套餐并配置",
+          "AI_HERO_INTRO": "创客云（Maker）提供基础版、旗舰版与团队版三档海外加速方案，覆盖 100GB 至 1000GB 月流量，支持 3 台至 20 台设备同时在线，可按设备需求与订阅周期灵活选择。",
+          "AI_HERO_SUBTITLE": "创客云（Maker）多档套餐按需选用",
+          "AI_HIGHLIGHT_1": "基础版月付 ¥15，含 100GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版月付 ¥35，支持 5 台设备",
+          "AI_HIGHLIGHT_3": "团队版月付 ¥85，含 1000GB 流量",
+          "AI_PLANS_INTRO": "基础版适合单人轻度使用，旗舰版面向多设备流媒体与游戏场景，团队版提供 1000GB 流量、20 台设备与定制路由，按年付均低于月付总价。",
+          "AI_PLANS_TITLE": "对比基础版、旗舰版与团队版",
+          "AI_STEP_TEXT_1": "根据每月流量、常用设备数量与是否需要流媒体或游戏加速，在基础版、旗舰版、团队版之间选定一档。",
+          "AI_STEP_TEXT_2": "确认所选套餐的设备额度与订阅周期，查看客户端对当前设备系统的适配要求。",
+          "AI_STEP_TEXT_3": "依照对应客户端文档导入订阅信息，完成节点同步后即可按套餐额度使用。",
+          "AI_STEP_TITLE_1": "选择服务档位",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "创客云（Maker）多档加速方案",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。多设备需求建议从旗舰版起步，团队协作可直接选择团队版。",
+          "AI_FAQ_ANSWER_2": "按年付更划算：基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年。长期使用建议直接选择年付方案，减少续费次数。",
+          "AI_FAQ_ANSWER_3": "可以先从基础版开始，每月 100GB 流量满足日常浏览和轻量视频。若经常观看流媒体或需要游戏加速，建议升级到旗舰版，其 IPLC 专线对游戏延迟优化更明显。",
+          "AI_FAQ_ANSWER_4": "创客云支持 Windows、macOS、iOS、Android 和路由器等常见设备类型。具体客户端请根据操作系统选择对应的订阅工具，并按照客户端文档导入订阅链接。",
+          "AI_FAQ_ANSWER_5": "套餐流量按自然月重置。超出当月流量后，可以手动升级套餐或等待下月恢复。旗舰版与团队版流量更充裕，适合中重度使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐支持多少台设备同时在线？",
+          "AI_FAQ_QUESTION_2": "月付和年付价格有什么区别？",
+          "AI_FAQ_QUESTION_3": "基础版和旗舰版应该怎么选？",
+          "AI_FAQ_QUESTION_4": "创客云支持哪些设备客户端？",
+          "AI_FAQ_QUESTION_5": "套餐流量用完了怎么办？",
+          "AI_FAQ_TITLE": "套餐与使用常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "flowercloudx.com",
+    "host": "flowercloudx.com"
+  },
+  "file_hashes": {
+    "index.html": "9c53e24f726643c8855a999cd1d81577ab5f811c631a085434bc8bd78b3818cb",
+    "sitemap.xml": "02789539549d2beee92722a58ccde967245d644255f7c33150609c75a88241db",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "caa68b8133247694b2ef572d3fa55216dabaa4b993119907cb2479be12b2875d",
+    "robots.txt": "a4368b9d740c7a7319ce3cde25c5865b5e7a3c7e9cbc0df1097534f2b654f31d",
+    "222744c24b8c16026a499616e6c4aebd.txt": "a0982b3ec7adde5e65769248d7da124b933a5be23466e3453c6feb0c40b6bb09"
+  },
+  "revision": "588ab7498d7651200a6f274a2882e118109fd40fceb489098949c4fa50c3fc5f"
+}
